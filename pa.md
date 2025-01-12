@@ -110,10 +110,10 @@ Built on cutting-edge technology, NewsHub combines PHP and the Laravel Framework
 ### 2. Video presentation
 
 
-![Demo Video](https://github.com/luizhqueiroz/LBAW-NewsHub/blob/main/docs/demo_video.png)
+[![Assista ao vídeo](https://raw.githubusercontent.com/luizhqueiroz/LBAW-NewsHub/main/docs/demo_video.png)](https://raw.githubusercontent.com/luizhqueiroz/LBAW-NewsHub/main/docs/lbaw24142.mp4)
 
 
-To watch the video presentation, click [here](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24142/-/blob/main/docs/lbaw24142.mp4)
+To watch the video presentation, click [here](https://github.com/luizhqueiroz/LBAW-NewsHub/blob/main/docs/lbaw24142.mp4)
 
 ---
 

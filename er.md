@@ -27,7 +27,7 @@ This artifact outlines the specifications for the actors and user stories, provi
 
 ### 1. Actors
 
-![actors drawio](https://github.com/user-attachments/assets/d0505fd2-ef72-4076-bf0d-e5bb225acf7b)      
+![actors drawio](https://github.com/user-attachments/assets/fa06afb8-afc3-4e39-a041-4bf0e1e9c875)
 Figure 1: NewsHub Actors
 
 | Identifier | Description |

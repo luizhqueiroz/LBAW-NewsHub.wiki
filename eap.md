@@ -804,5 +804,5 @@ GROUP24142, 20/11/2024
 
 * Raphael Moragas Dias Taveira Gonçalves, up202103338@up.pt
 * João Victor Botelho Duarte, up202102361@up.pt
-* Luiz Henrique Mamede Queiroz, up202102362@up.pt
-* Victor Duarte Frauzino Lima de Matos, up202102358@up.pt (Editor)
+* Luiz Henrique Mamede Queiroz, up202102362@up.pt (Editor)
+* Victor Duarte Frauzino Lima de Matos, up202102358@up.pt

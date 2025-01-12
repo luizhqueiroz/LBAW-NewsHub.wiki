@@ -10,7 +10,7 @@ Whether you're a casual viewer or a dedicated cinephile, NewsHub offers an engag
 
 ### 1. Installation
 
-The final version of the source code is now available in the group's Git repository. You can access it [here](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24142).
+The final version of the source code is now available in the group's Git repository. You can access it [here](https://github.com/luizhqueiroz/LBAW-NewsHub).
 
 The Docker image is available at the group's GitLab Container Registry using the production database and can be run with:
 
@@ -109,7 +109,9 @@ Built on cutting-edge technology, NewsHub combines PHP and the Laravel Framework
 
 ### 2. Video presentation
 
-![Demo Video](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24142/-/raw/main/docs/demo_video.png)
+
+![Demo Video](https://github.com/luizhqueiroz/LBAW-NewsHub/blob/main/docs/demo_video.png)
+
 
 To watch the video presentation, click [here](https://gitlab.up.pt/lbaw/lbaw2425/lbaw24142/-/blob/main/docs/lbaw24142.mp4)
 
